@@ -37,7 +37,7 @@
 **Help**
 - [FAQ & troubleshooting](FAQ-and-Troubleshooting)
 - [Known limitations](Known-Limitations)
-- [Release 1.3.1](Release-1.3.1)
+- [Release 1.3.2](Release-1.3.2)
 
 ---
-<sub>Docs for <strong>v1.3.1</strong> · <a href="https://character-card-studio.bigsombar.workers.dev/">Open the editor ↗</a></sub>
+<sub>Docs for <strong>v1.3.2</strong> · <a href="https://character-card-studio.cc/">Open the editor ↗</a></sub>

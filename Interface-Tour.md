@@ -51,7 +51,7 @@ Below 900 px the rail becomes a **four-pin dock** with a **Sections** button. Th
 | `Escape` | Close a dialog, sheet or full-screen editor |
 | `Enter` | Commit a key chip, or finish a single-line mobile field |
 
-There is no command palette and no other global shortcut in v1.3.1.
+There is no command palette and no other global shortcut in v1.3.2.
 
 ## Save state, explained
 

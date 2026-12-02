@@ -7,9 +7,9 @@
 ![local-first](https://img.shields.io/badge/local--first-14A76C?style=for-the-badge)
 ![no account](https://img.shields.io/badge/no_account-FFE400?style=for-the-badge)
 ![CCv3](https://img.shields.io/badge/CCv3_3.0-FF652F?style=for-the-badge)
-![docs](https://img.shields.io/badge/docs_v1.3.1-555555?style=for-the-badge)
+![docs](https://img.shields.io/badge/docs_v1.3.2-555555?style=for-the-badge)
 
-**[Open the editor ↗](https://character-card-studio.bigsombar.workers.dev/)** · **[60-second quickstart →](Quickstart)**
+**[Open the editor ↗](https://character-card-studio.cc/)** · **[60-second quickstart →](Quickstart)**
 
 </div>
 
@@ -70,13 +70,16 @@ The standard export stays untouched. See [Compatibility](Compatibility) for the 
 
 ## About this wiki
 
-This documentation describes **v1.3.1** (December 2026). Each page reflects the current UI labels; if a release changes a name or a flow, the page is updated alongside it.
+This documentation describes **v1.3.2** (December 2026). Each page reflects the current UI labels; if a release changes a name or a flow, the page is updated alongside it.
 
-- [What changed in 1.3.1](Release-1.3.1)
+> [!WARNING]
+> Moving from the old `character-card-studio.bigsombar.workers.dev` address? Browser storage is origin-scoped, so [export your cards first](Release-1.3.2). The legacy host is still online during the migration window.
+
+- [What changed in 1.3.2](Release-1.3.2)
 - [Known limitations](Known-Limitations)
 - [Troubleshooting and FAQ](FAQ-and-Troubleshooting)
 - [Glossary](Glossary)
 
 ---
 
-<sub>[Open the editor](https://character-card-studio.bigsombar.workers.dev/) · [GitHub repository](https://github.com/bigsombar/character-card-studio) · [Releases](https://github.com/bigsombar/character-card-studio/releases) · [Report an issue](https://github.com/bigsombar/character-card-studio/issues)</sub>
+<sub>[Open the editor](https://character-card-studio.cc/) · [GitHub repository](https://github.com/bigsombar/character-card-studio) · [Releases](https://github.com/bigsombar/character-card-studio/releases) · [Report an issue](https://github.com/bigsombar/character-card-studio/issues)</sub>

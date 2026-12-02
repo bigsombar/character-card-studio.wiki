@@ -58,4 +58,4 @@
 
 ## Related
 
-[Privacy and local data](Privacy-and-Local-Data) · [Compatibility](Compatibility) · [Troubleshooting](FAQ-and-Troubleshooting) · [Release 1.3.1](Release-1.3.1)
+[Privacy and local data](Privacy-and-Local-Data) · [Compatibility](Compatibility) · [Troubleshooting](FAQ-and-Troubleshooting) · [Release 1.3.2](Release-1.3.2)

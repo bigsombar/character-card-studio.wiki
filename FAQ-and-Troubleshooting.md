@@ -163,7 +163,7 @@ The host blocked the browser download (CORS) or the file was unreachable.
 
 Open an issue with:
 
-- the app version (`v1.3.1` shown in the top bar), browser and OS;
+- the app version (`v1.3.2` shown in the top bar), browser and OS;
 - the file type and, if possible, the original card;
 - the exact message shown in the dialog;
 - a screenshot of the error;

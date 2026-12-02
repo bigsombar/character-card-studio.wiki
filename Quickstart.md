@@ -11,7 +11,7 @@
 
 ## 1. Open the editor
 
-**[Open Character Card Studio ↗](https://character-card-studio.bigsombar.workers.dev/)**
+**[Open Character Card Studio ↗](https://character-card-studio.cc/)**
 
 The editor opens with a blank “Untitled character” and a placeholder portrait. A blank card is a valid starting point: every field is empty and ready to write.
 
