@@ -21,6 +21,10 @@
 - [Assets & media](Assets-and-Media)
 - [Linked media](Linked-Media)
 
+**Power tools**
+- [Tools](Tools)
+- [Advanced JSON](Advanced-JSON)
+
 **Export**
 - [Exporting cards](Exporting-Cards)
 - [Compatibility](Compatibility)

@@ -4,10 +4,10 @@
 
 **A CCv3 character card and lorebook editor that runs entirely in your browser.**
 
-![local-first](https://img.shields.io/badge/local--first-IndexedDB-14A76C?style=for-the-badge&labelColor=1E1E1E)
-![no account](https://img.shields.io/badge/no_account-required-FFE400?style=for-the-badge&labelColor=1E1E1E)
-![CCv3](https://img.shields.io/badge/CCv3-3.0-FF652F?style=for-the-badge&labelColor=1E1E1E)
-![docs](https://img.shields.io/badge/docs-v1.3.1-555555?style=for-the-badge&labelColor=1E1E1E)
+![local-first](https://img.shields.io/badge/local--first-14A76C?style=for-the-badge)
+![no account](https://img.shields.io/badge/no_account-FFE400?style=for-the-badge)
+![CCv3](https://img.shields.io/badge/CCv3-3.0-FF652F?style=for-the-badge)
+![docs](https://img.shields.io/badge/docs-v1.3.1-555555?style=for-the-badge)
 
 **[Open the editor ↗](https://character-card-studio.bigsombar.workers.dev/)** · **[60-second quickstart →](Quickstart)**
 
