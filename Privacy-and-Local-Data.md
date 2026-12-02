@@ -6,7 +6,8 @@
 |---|---|---|
 | The open card (all fields, greetings, lorebook, asset metadata) | IndexedDB database `ccv3-editor`, one `project` record | Reload, browser restart, offline use |
 | Image, audio and video files | IndexedDB `assets` store, keyed by `embeded://` URI | Reload, browser restart |
-| Proxy preference and one-time consent | `localStorage` + a cookie | Until site data is cleared |
+| Portrait cache, mobile dock pins, linked-media proxy preference | `localStorage` | Until site data is cleared |
+| One-time proxy risk acknowledgement | Cookie `ccs_proxy_consent` | One year |
 | Exported cards | Your Downloads folder | As long as you keep the file |
 
 There is **no library**: the editor keeps one open project. Loading another card replaces it.
