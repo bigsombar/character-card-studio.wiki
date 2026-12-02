@@ -1,6 +1,6 @@
 **Book-wide settings live in one drawer.** Open **Book settings** in the Lorebook header to change the name, retrieval budget and recursion, or to import and export the whole book.
 
-<img src="media/lorebook-book-settings.png" width="860" alt="Lorebook book settings drawer with name, scan depth, token budget and import/export">
+<a href="media/lorebook-book-settings.png"><img src="media/lorebook-book-settings.png" width="860" alt="Lorebook book settings drawer with name, scan depth, token budget and import/export"></a>
 
 ## Book identity
 

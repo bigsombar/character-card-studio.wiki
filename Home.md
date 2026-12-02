@@ -22,13 +22,13 @@ Character Card Studio is a free, local-first editor for **Character Card V3 (CCv
 
 It is built for card creators, writers and developers working on characters and lorebooks for AI storytelling and roleplay.
 
-<img src="media/editor-character.png" width="860" alt="Character Card Studio editing the Nora Bennett example card">
+<a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Character Card Studio editing the Nora Bennett example card"></a>
 
-<sub>The editor with the CC0 **Nora Bennett** example card. Screenshots in this wiki use that card.</sub>
+<sub>The editor with the CC0 **Nora Bennett** example card. Screenshots in this wiki use that card — click one to open it full size.</sub>
 
 ## Why creators choose it
 
-| | What it means |
+| Feature | What it means |
 |---|---|
 | **Complete V3 editing** | Every CCv3 field in one place: greetings, group greetings, system prompts, post-history instructions, multilingual creator notes, source links, tags and raw JSON. |
 | **A real lorebook workspace** | Write entries, keys, secondary keys, regex triggers, priorities, insertion order and per-entry extensions without hand-editing JSON. Drag to reorder, duplicate an entry, work comfortably on mobile. |

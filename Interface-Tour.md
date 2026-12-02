@@ -1,6 +1,6 @@
 **One workspace, nine sections, no menus to hunt through.** The editor is a single screen: the left rail switches sections, the portrait column stays visible when it makes sense, and the right side is the writing surface.
 
-<img src="media/editor-character.png" width="860" alt="Desktop editor layout with the section rail, portrait column and character fields">
+<a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Desktop editor layout with the section rail, portrait column and character fields"></a>
 
 <sub>Desktop: section rail · card file strip and portrait · active section.</sub>
 
@@ -39,7 +39,7 @@ Below 900 px the rail becomes a **four-pin dock** with a **Sections** button. Th
 - Import, export, portrait and **Remove card** live in the **Card menu**.
 - Android back and `Escape` close sheets and editors before leaving the page.
 
-<img src="media/mobile-sections.png" width="300" alt="Mobile All sections sheet with search and pin controls">
+<a href="media/mobile-sections.png"><img src="media/mobile-sections.png" width="300" alt="Mobile All sections sheet with search and pin controls"></a>
 
 <sub>The mobile **All sections** sheet. Tap the pin icon to change the four dock shortcuts.</sub>
 

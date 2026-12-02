@@ -36,4 +36,4 @@
 - [Release 1.3.1](Release-1.3.1)
 
 ---
-<sub>Docs for **v1.3.1** · [Open the editor ↗](https://character-card-studio.bigsombar.workers.dev/)</sub>
+<sub>Docs for <strong>v1.3.1</strong> · <a href="https://character-card-studio.bigsombar.workers.dev/">Open the editor ↗</a></sub>

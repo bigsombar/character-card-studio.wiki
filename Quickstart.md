@@ -43,7 +43,7 @@ The **Character** section holds the fields readers see first:
 
 On desktop, each text field has a **Help** tooltip. Every field has a live character count and `{{char}}` / `{{user}}` macro highlighting. Changes autosave to IndexedDB within about a second — there is no Save button.
 
-<img src="media/editor-character.png" width="860" alt="Character section with name, description and first message">
+<a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Character section with name, description and first message"></a>
 
 ## 4. Export the card
 

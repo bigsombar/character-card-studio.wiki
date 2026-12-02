@@ -1,6 +1,6 @@
 **A lorebook keeps world detail out of the permanent prompt.** Entries are injected only when their keys match the conversation, so you can write far more setting than the character description could hold.
 
-<img src="media/editor-lorebook.png" width="860" alt="Lorebook editor with entry outline, entry text and activation rail">
+<a href="media/editor-lorebook.png"><img src="media/editor-lorebook.png" width="860" alt="Lorebook editor with entry outline, entry text and activation rail"></a>
 
 ## What a lorebook is
 
@@ -38,7 +38,7 @@ Import rules:
 
 Below 1200 px the layout becomes a list plus a full-screen entry editor. On a phone the flow is **list → entry**, with the same fields.
 
-<img src="media/mobile-lorebook.png" width="300" alt="Mobile lorebook entry list"> <img src="media/mobile-entry.png" width="300" alt="Mobile lorebook entry editor">
+<a href="media/mobile-lorebook.png"><img src="media/mobile-lorebook.png" width="300" alt="Mobile lorebook entry list"></a> <a href="media/mobile-entry.png"><img src="media/mobile-entry.png" width="300" alt="Mobile lorebook entry editor"></a>
 
 <sub>Mobile: the entry list and the full-screen entry editor.</sub>
 

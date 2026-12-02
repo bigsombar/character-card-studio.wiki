@@ -1,6 +1,6 @@
 **The details that make a card attributable, searchable and maintainable.** Creator metadata does not change the roleplay prompt, but it is what readers and frontends use to identify, filter and version a card.
 
-<img src="media/editor-creator.png" width="860" alt="Creator section with creator name, version, nickname, notes and tags">
+<a href="media/editor-creator.png"><img src="media/editor-creator.png" width="860" alt="Creator section with creator name, version, nickname, notes and tags"></a>
 
 ## Fields
 

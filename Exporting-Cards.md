@@ -1,6 +1,6 @@
 **Three formats, three jobs.** CHARX is the complete archive, JSON is the portable file, PNG is the image card. Pick by what the destination can read, not by what looks smallest.
 
-<img src="media/export-dialog.png" width="860" alt="Export dialog with CHARX selected, JSON and PNG alternatives, and compatibility switches">
+<a href="media/export-dialog.png"><img src="media/export-dialog.png" width="860" alt="Export dialog with CHARX selected, JSON and PNG alternatives, and compatibility switches"></a>
 
 ## Choose a format
 

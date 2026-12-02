@@ -1,6 +1,6 @@
 **Images, audio and video that travel with the card.** The Assets section stores the files in your browser and keeps only lightweight metadata inside the card itself.
 
-<img src="media/editor-assets.png" width="860" alt="Assets panel with filters, storage usage and media cards">
+<a href="media/editor-assets.png"><img src="media/editor-assets.png" width="860" alt="Assets panel with filters, storage usage and media cards"></a>
 
 ## How assets are stored
 
@@ -56,7 +56,7 @@ Click an asset to open its details:
 | **Delete** | Removes the card entry and the stored file after a confirmation. |
 | **Type selector** | Moves a local asset to another type, rewrites references and preserves main rules. |
 
-<img src="media/asset-details.png" width="860" alt="Asset details dialog with preview, type, size and actions">
+<a href="media/asset-details.png"><img src="media/asset-details.png" width="860" alt="Asset details dialog with preview, type, size and actions"></a>
 
 > [!NOTE]
 > The only main icon cannot change type until another icon exists. The editor explains this inline instead of letting you break the card.

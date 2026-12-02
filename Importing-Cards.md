@@ -8,7 +8,7 @@
 
 The picker accepts `.charx`, `.json` and `.png` only. Anything else shows **Unsupported file type**.
 
-<img src="media/mobile-character.png" width="300" alt="Mobile character screen with the card menu and export actions">
+<a href="media/mobile-character.png"><img src="media/mobile-character.png" width="300" alt="Mobile character screen with the card menu and export actions"></a>
 
 <sub>On mobile, import and export live in the card menu and the top bar.</sub>
 

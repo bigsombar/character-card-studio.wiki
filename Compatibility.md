@@ -1,6 +1,6 @@
 **A card is portable, but frontends are not identical.** This page explains what the two compatibility modes change, and what different apps actually read. Verified against releases and source in **December 2026** — treat it as a snapshot, not a permanent spec.
 
-<img src="media/export-dialog.png" width="860" alt="Export dialog with RisuAI and SillyTavern compatibility switches">
+<a href="media/export-dialog.png"><img src="media/export-dialog.png" width="860" alt="Export dialog with RisuAI and SillyTavern compatibility switches"></a>
 
 ## Format support at a glance
 

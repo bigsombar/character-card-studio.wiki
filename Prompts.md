@@ -1,6 +1,6 @@
 **Two optional fields that override the frontend's own prompt behaviour.** Use them when the card needs a specific instruction style, not as a place for more character description.
 
-<img src="media/editor-prompts.png" width="860" alt="Prompts section with system prompt and post-history instructions">
+<a href="media/editor-prompts.png"><img src="media/editor-prompts.png" width="860" alt="Prompts section with system prompt and post-history instructions"></a>
 
 ## The fields
 

@@ -1,6 +1,6 @@
 **Give readers more than one way to start.** The Greetings section manages the first message, alternate openings, and the openings reserved for group chats.
 
-<img src="media/editor-greetings.png" width="860" alt="Greetings section with six alternate greetings">
+<a href="media/editor-greetings.png"><img src="media/editor-greetings.png" width="860" alt="Greetings section with six alternate greetings"></a>
 
 ## The three kinds of opening
 
@@ -32,7 +32,7 @@ The **Groups** section is a separate list for openings that only make sense when
 - There is no promote action — they are not interchangeable with the first message.
 - Support varies: some frontends ignore `group_only_greetings` entirely.
 
-<img src="media/editor-groups.png" width="860" alt="Groups section with group-only greetings">
+<a href="media/editor-groups.png"><img src="media/editor-groups.png" width="860" alt="Groups section with group-only greetings"></a>
 
 > [!NOTE]
 > A card can look like it “has one greeting” in a frontend that does not read alternates or group greetings. The editor stores them all; the frontend decides what to show.

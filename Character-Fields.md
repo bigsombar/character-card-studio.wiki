@@ -1,6 +1,6 @@
 **The Character section is the heart of the card.** It holds the name, the persona text and the opening message — the fields every frontend reads.
 
-<img src="media/editor-character.png" width="860" alt="Character section showing name, description and first message">
+<a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Character section showing name, description and first message"></a>
 
 ## The six fields
 

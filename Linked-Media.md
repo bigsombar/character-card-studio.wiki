@@ -1,6 +1,6 @@
 **Turn remote image links into files inside the card.** Cards copied from the web often reference `https://…` images in their text. Linked media downloads those files into the card so the result is self-contained.
 
-<img src="media/editor-tools.png" width="860" alt="Tools section with find and replace, emphasis cleanup and linked media">
+<a href="media/editor-tools.png"><img src="media/editor-tools.png" width="860" alt="Tools section with find and replace, emphasis cleanup and linked media"></a>
 
 ## What gets scanned
 
