@@ -8,7 +8,7 @@
 |---|:---:|:---:|:---:|:---:|---|
 | **SillyTavern** 1.19+ | ✅ | ✅ preferred | ✅ import | Extracted on import | ✅ World Info |
 | **RisuAI** (2026) | ✅ | ✅ preferred | ✅ native | ✅ first-class | ✅ incl. decorators |
-| **Agnai** | ✅ first chunk | ⚠️ often not detected | ❌ | ❌ | ⚠️ V2 cards only |
+| **Agnai** | ⚠️ first chunk only | ⚠️ often not detected | ❌ | ❌ | ⚠️ V2 cards only |
 | **Chub** | ✅ | ⚠️ undocumented | ❌ documented | ❌ | ✅ character book |
 | **KoboldAI / Lite** | ⚠️ basic fields | ❌ | ❌ | ❌ | Separate world info |
 | **JanitorAI** | Closed platform | — | — | — | Native, not card-importable |
