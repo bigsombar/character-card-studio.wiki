@@ -41,7 +41,7 @@ The **Character** section holds the fields readers see first:
 | **First message** | The opening message of a new chat. This is where a card earns its first impression. |
 | **Example messages** | Sample dialogue that teaches the model the character's voice. |
 
-On desktop, each text field has a **Help** tooltip. Every field has a live character count and `{{char}}` / `{{user}}` macro highlighting. Changes autosave to IndexedDB within about a second — there is no Save button.
+On desktop, each text field has a **Help** tooltip. Long fields show a live character count, and `{{char}}` / `{{user}}` macros are highlighted. Changes autosave to IndexedDB within about a second — there is no Save button.
 
 <a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Character section with name, description and first message"></a>
 

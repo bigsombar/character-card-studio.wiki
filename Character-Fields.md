@@ -13,7 +13,7 @@
 | **First message** | `first_mes` | The opening message of a new chat. | Sets voice, pacing and the hook. Markdown and images are allowed if the target frontend renders them. |
 | **Example messages** | `mes_example` | Sample dialogue that teaches the model how the character speaks. | Conventional format: blocks separated by `<START>`, with `{{user}}:` and `{{char}}:` lines. |
 
-Every field grows as you type, keeps a live character count, and highlights `{{char}}`, `{{user}}`, `*italics*` and quoted spans. The **?** next to a label opens field help.
+Most fields grow as you type, long text fields keep a live character count, and `{{char}}`, `{{user}}`, `*italics*` and quoted spans are highlighted. The **?** next to a label opens field help.
 
 > [!NOTE]
 > Counts are characters, not tokens. The lorebook shows an approximate token estimate (`characters ÷ 4`); treat it as a rough guide, not a tokenizer.
