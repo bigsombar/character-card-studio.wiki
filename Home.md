@@ -6,8 +6,8 @@
 
 ![local-first](https://img.shields.io/badge/local--first-14A76C?style=for-the-badge)
 ![no account](https://img.shields.io/badge/no_account-FFE400?style=for-the-badge)
-![CCv3](https://img.shields.io/badge/CCv3-3.0-FF652F?style=for-the-badge)
-![docs](https://img.shields.io/badge/docs-v1.3.1-555555?style=for-the-badge)
+![CCv3](https://img.shields.io/badge/CCv3_3.0-FF652F?style=for-the-badge)
+![docs](https://img.shields.io/badge/docs_v1.3.1-555555?style=for-the-badge)
 
 **[Open the editor ↗](https://character-card-studio.bigsombar.workers.dev/)** · **[60-second quickstart →](Quickstart)**
 
