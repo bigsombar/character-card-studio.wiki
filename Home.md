@@ -73,7 +73,7 @@ The standard export stays untouched. See [Compatibility](Compatibility) for the 
 This documentation describes **v1.3.2** (December 2026). Each page reflects the current UI labels; if a release changes a name or a flow, the page is updated alongside it.
 
 > [!WARNING]
-> Moving from the old `character-card-studio.bigsombar.workers.dev` address? Browser storage is origin-scoped, so [export your cards first](Release-1.3.2). The legacy host is still online during the migration window.
+> Moving from the old `character-card-studio.bigsombar.workers.dev` address? Browser storage is origin-scoped, so [export your cards first](Release-1.3.2). The legacy host has now been retired; projects saved only there are not reachable at that address.
 
 - [What changed in 1.3.2](Release-1.3.2)
 - [Known limitations](Known-Limitations)
