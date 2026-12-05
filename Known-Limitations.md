@@ -30,7 +30,7 @@
 | **The only main icon cannot change type** | The card must keep a portrait | Add another icon first |
 | **No embedding/vectorization editor** | Frontend-specific and not part of the portable UI | Set it in the frontend or raw JSON/extensions |
 | **No decorator execution** | The editor is not a runtime | Decorators are preserved for the frontend |
-| **UI is English-only** | — | The wiki is English; card content can be any language |
+| **UI is English-only** | — | The documentation is English; card content can be any language |
 | **No light theme** | Dark-only design | — |
 | **No offline install/service worker** | The app is a static SPA, not a PWA cache | The tab keeps working after load; a reload needs network |
 
@@ -42,7 +42,7 @@
 | **SillyTavern mode needs a folder-safe character name** | Asset URLs include the name | Avoid reserved filename characters and trailing dots/spaces |
 | **RisuAI macros are literal elsewhere** | `{{image::…}}` is RisuAI syntax | Use the standard CHARX as the primary file |
 | **RisuAI lists aliased assets twice** | Aliases point at the same files | Accept it, or skip the RisuAI variant |
-| **Group greetings are often ignored** | No shared group-chat behavior | Make the first message self-sufficient |
+| **Group greetings are often ignored** | No shared group-chat behaviour | Make the first message self-sufficient |
 | **Remote `https://` assets may be ignored** | Frontends may refuse remote assets for safety | Download them into the card with [Linked media](Linked-Media) |
 | **Some apps only read V2 JSON** | Format support varies | Ship CHARX or a PNG, or keep a V2 copy |
 | **Frontends may override scan depth / token budget** | User settings take precedence | Test in the target app |
@@ -58,4 +58,4 @@
 
 ## Related
 
-[Privacy and local data](Privacy-and-Local-Data) · [Compatibility](Compatibility) · [Troubleshooting](FAQ-and-Troubleshooting) · [Release 1.3.2](Release-1.3.2)
+[Privacy and local data](Privacy-and-Local-Data) · [Compatibility](Compatibility) · [Troubleshooting](FAQ-and-Troubleshooting) · [Releases and changelog](https://github.com/bigsombar/character-card-studio/releases)

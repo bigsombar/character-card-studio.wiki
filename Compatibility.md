@@ -1,4 +1,4 @@
-**A card is portable, but frontends are not identical.** This page explains what the two compatibility modes change, and what different apps actually read. Verified against releases and source in **December 2026** — treat it as a snapshot, not a permanent spec.
+**A card is portable, but frontends are not identical.** This page explains what the two compatibility modes change, and what different apps actually read. Verified against releases and source in **December 2026**; re-verify against the current frontend release, and treat this as a snapshot rather than a permanent spec.
 
 <a href="media/export-dialog.png"><img src="media/export-dialog.png" width="860" alt="Export dialog with RisuAI and SillyTavern compatibility switches"></a>
 
@@ -7,7 +7,7 @@
 | Frontend | PNG `chara` | PNG `ccv3` | CHARX | Runtime assets | Lorebook |
 |---|:---:|:---:|:---:|:---:|---|
 | **SillyTavern** 1.19+ | ✅ | ✅ preferred | ✅ import | Extracted on import | ✅ World Info |
-| **RisuAI** (2026) | ✅ | ✅ preferred | ✅ native | ✅ first-class | ✅ incl. decorators |
+| **RisuAI** | ✅ | ✅ preferred | ✅ native | ✅ first-class | ✅ incl. decorators |
 | **Agnai** | ⚠️ first chunk only | ⚠️ often not detected | ❌ | ❌ | ⚠️ V2 cards only |
 | **Chub** | ✅ | ⚠️ undocumented | ❌ documented | ❌ | ✅ character book |
 | **KoboldAI / Lite** | ⚠️ basic fields | ❌ | ❌ | ❌ | Separate world info |

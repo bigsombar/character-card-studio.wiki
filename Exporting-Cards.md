@@ -62,7 +62,7 @@ Before writing anything, the dialog validates the card:
 - **Errors** block export — the button is disabled and the panel explains each issue.
 - **Warnings** do not block export — they list things like omitted media, unreachable HTTPS assets, or references that compatibility modes could not rewrite.
 
-Fix errors in the relevant section or in [Advanced → raw JSON](Interface-Tour), then export again.
+Fix errors in the relevant section or in [Advanced → raw JSON](Advanced-JSON), then export again.
 
 ## Filenames and dates
 

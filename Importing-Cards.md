@@ -72,7 +72,7 @@ Archives are checked for zip-slip paths, encrypted entries, oversized contents a
 
 ## After the import
 
-1. Check the name, entry count and asset count in the top bar and **Character** section.
+1. Check the card name in the top bar, then the entry and asset counts in **Advanced → Content** (or in the import summary).
 2. Review any warnings.
 3. If the card links to remote media, decide whether to [download linked media](Linked-Media).
 4. Export a CHARX backup before making large edits.

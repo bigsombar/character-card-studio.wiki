@@ -24,7 +24,7 @@ It is built for card creators, writers and developers working on characters and 
 
 <a href="media/editor-character.png"><img src="media/editor-character.png" width="860" alt="Character Card Studio editing the Nora Bennett example card"></a>
 
-<sub>The editor with the CC0 **Nora Bennett** example card. Screenshots in this wiki use that card — click one to open it full size.</sub>
+<sub>The editor with the CC0 **Nora Bennett** example card. Screenshots in this documentation use that card — click one to open it full size.</sub>
 
 ## Why creators choose it
 
@@ -68,14 +68,14 @@ Cards exported here load in SillyTavern, RisuAI and other CCv3-compatible fronte
 
 The standard export stays untouched. See [Compatibility](Compatibility) for the details and the trade-offs.
 
-## About this wiki
+## About this documentation
 
-This documentation describes **v1.3.2** (December 2026). Each page reflects the current UI labels; if a release changes a name or a flow, the page is updated alongside it.
+This documentation tracks the current release. Each page reflects the current UI labels; when a release changes a name or a flow, the page is updated alongside it.
 
-> [!WARNING]
-> Moving from the old `character-card-studio.bigsombar.workers.dev` address? Browser storage is origin-scoped, so [export your cards first](Release-1.3.2). The legacy host has now been retired; projects saved only there are not reachable at that address.
+> [!NOTE]
+> The old `character-card-studio.bigsombar.workers.dev` host has been retired. Browser storage is origin-scoped, so projects saved there are not available at the current address. If a tab with the old address is still open, export your cards there before closing it.
 
-- [What changed in 1.3.2](Release-1.3.2)
+- [Releases and changelog](https://github.com/bigsombar/character-card-studio/releases)
 - [Known limitations](Known-Limitations)
 - [Troubleshooting and FAQ](FAQ-and-Troubleshooting)
 - [Glossary](Glossary)

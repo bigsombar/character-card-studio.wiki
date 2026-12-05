@@ -57,7 +57,7 @@ The **Pre-export check** must show no errors. Warnings do not block export.
 
 ## Check that it worked
 
-- ✅ The card name appears in the top bar, next to the `v3.0` spec chip.
+- ✅ The card name appears in the top bar, next to the build badge.
 - ✅ The save indicator says **Saved**.
 - ✅ Reload the tab — the card is still there.
 - ✅ The exported file opens in your frontend or re-imports into the editor.

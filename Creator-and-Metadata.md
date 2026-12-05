@@ -39,7 +39,7 @@ The main **Creator notes** field stays the canonical text. Use it for the primar
 
 ## Source links
 
-`source` records where the card came from. It is populated automatically during import and export and is shown read-only here. Hand-editing it is possible from [Advanced → raw JSON](Interface-Tour), but most creators never need to.
+`source` records where the card came from. It is populated automatically during import and export and is shown read-only here. Hand-editing it is possible from [Advanced → raw JSON](Advanced-JSON), but most creators never need to.
 
 ## A good metadata checklist
 

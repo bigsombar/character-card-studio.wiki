@@ -8,7 +8,7 @@
 
 | Area | What it does |
 |---|---|
-| **Top bar** | Card name, autosave state, `v3.0` spec chip and the **Export** button. |
+| **Top bar** | Card name, autosave state, build badge (`DEV` on the playground, the release version in production) and the **Export** button. |
 | **Section rail** (left) | Switches between the nine sections. Each label has a one-line hint on hover. |
 | **Card file strip** | **Choose card file** / **Remove card file** and the current file name. |
 | **Portrait column** | The card's main icon: **Upload portrait**, **Compress**, **Show portrait**, and the estimated PNG size. |
@@ -51,7 +51,7 @@ Below 900 px the rail becomes a **four-pin dock** with a **Sections** button. Th
 | `Escape` | Close a dialog, sheet or full-screen editor |
 | `Enter` | Commit a key chip, or finish a single-line mobile field |
 
-There is no command palette and no other global shortcut in v1.3.2.
+There is no command palette and no other global shortcut.
 
 ## Save state, explained
 

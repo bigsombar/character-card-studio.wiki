@@ -42,7 +42,7 @@ You picked a standalone `lorebook_v3` JSON in the card importer.
 
 Importing replaces the open card immediately, without a confirmation step.
 
-**Fix:** there is no built-in undo. If you exported a backup, re-import it. This is why the wiki repeatedly says: export before importing.
+**Fix:** there is no built-in undo. If you exported a backup, re-import it. Export before importing — that is the rule this documentation repeats most.
 
 ## Editing and storage
 
@@ -93,7 +93,7 @@ Check, in order:
 2. A primary key actually appears in the scanned messages.
 3. **Scan depth** is large enough.
 4. The entry is not competing for a full **token budget**.
-5. The frontend honors the card's book settings instead of overriding them.
+5. The frontend honours the card's book settings instead of overriding them.
 6. For **Always** entries, the frontend supports `constant`.
 7. For **Regex**, the pattern is valid and the frontend's regex semantics match.
 
@@ -163,7 +163,7 @@ The host blocked the browser download (CORS) or the file was unreachable.
 
 Open an issue with:
 
-- the app version (`v1.3.2` shown in the top bar), browser and OS;
+- the app version (the build badge in the top bar: `DEV` or `vX.Y.Z`), browser and OS;
 - the file type and, if possible, the original card;
 - the exact message shown in the dialog;
 - a screenshot of the error;
